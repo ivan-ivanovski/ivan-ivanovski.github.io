@@ -3,7 +3,7 @@ other code), documentation, notes, plans, todo lists, history, pilot files,
 text, and any other content — is licensed under CC BY-NC 4.0, unless
 stated otherwise.
 
-Copyright (c) [2026] [IVAN IVANOVSKI]
+Copyright (c) 2026
 
 License: https://creativecommons.org/licenses/by-nc/4.0/
 Legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
