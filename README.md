@@ -1,6 +1,6 @@
 #### My README.md file
 
-First of all I'm glad you find my personal site repo and I hope you would like it.
+First of all I'm glad you find my personal site repo and I hope you will findly like it.
 
 As human computer software developer engineer my focus is on building 
 solutions for clients with and without AI. 
