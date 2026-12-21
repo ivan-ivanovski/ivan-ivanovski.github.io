@@ -12,3 +12,9 @@ AI, depending on what actually fits the problem.
 
 I also care about design, accessabiliry and usability. The current site design for you may look simple look deep you will find ease to use and navigate, why, just works for me now
 I’ll keep improving it over time.
+
+#### LICENSE
+
+All content in this repository is licensed under CC BY-NC 4.0.
+See `LICENSE` for details.
+https://creativecommons.org/licenses/by-nc/4.0/
